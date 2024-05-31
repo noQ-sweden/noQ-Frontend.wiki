@@ -19,3 +19,8 @@ This will install the necessary dependencies and start the development server. Y
 # Project Structure
 
 # Troubleshooting
+
+# Useful Tools and Plug-ins
+## VS Code
+If you're developing with VS Code, following plug-ins will make your life a bit easier
+* "Tailwind CSS IntelliSense" to get autocompletion, syntax highlighting and linting for the Tailwind CSS 
