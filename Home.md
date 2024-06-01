@@ -24,4 +24,7 @@ This will install the necessary dependencies and start the development server. Y
 ## VS Code
 If you're developing with VS Code, following plug-ins will make your life a bit easier
 * "ESLint" statically analyzes your code to quickly find problems.
-* "Tailwind CSS IntelliSense" to get autocompletion, syntax highlighting, and linting for the Tailwind CSS .
+* "Tailwind CSS IntelliSense" to get autocompletion, syntax highlighting, and linting for the Tailwind CSS.
+
+# Learning Material
+* Project uses Vite for builds. You can find a comprehensive 33 video guide to Vite in youtube: [https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST](https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST)
