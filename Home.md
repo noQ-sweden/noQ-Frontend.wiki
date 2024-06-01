@@ -28,3 +28,4 @@ If you're developing with VS Code, following plug-ins will make your life a bit 
 
 # Learning Material
 * Project uses Vite for builds. You can find a comprehensive 33 video guide to Vite in youtube: [https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST](https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST)
+* Tailwind css documentation: [https://tailwindcss.com/docs](https://tailwindcss.com/docs)
