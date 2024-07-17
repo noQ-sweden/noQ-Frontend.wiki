@@ -29,3 +29,13 @@ If you're developing with VS Code, following plug-ins will make your life a bit 
 # Learning Material
 * Project uses Vite for builds. You can find a comprehensive 33 video guide to Vite in youtube: [https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST](https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST)
 * Tailwind css documentation: [https://tailwindcss.com/docs](https://tailwindcss.com/docs)
+
+## GitHub Workflow
+In our organization, we use GitHub workflows to automate the testing, building, and deployment of our projects. These workflows are defined using YAML files located in the .github/workflows directory of each repository.
+
+Workflow Files
+Each workflow file in the .github/workflows directory defines a specific pipeline. Here are the main components of a typical workflow file:
+
+Triggers: Specify the events that trigger the workflow, such as push, pull_request, or a scheduled time.
+Jobs: Define a sequence of tasks that the workflow will run. Each job runs in a fresh instance of a virtual environment.
+Steps: Individual tasks within a job. These can include actions like checking out the repository, setting up Node.js, installing dependencies, running tests, and deploying the application.
