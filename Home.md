@@ -34,7 +34,7 @@ If you're developing with VS Code, following plug-ins will make your life a bit 
 In our organization, we use GitHub workflows to automate the testing, building, and deployment of our projects. These workflows are defined using YAML files located in the .github/workflows directory of each repository.
 
 Workflow Files
-Each workflow file in the .github/workflows directory defines a specific pipeline. Here are the main components of a typical workflow file:
+Each workflow file in the .github/workflows directory defines a specific pipeline. Here are the main components of our workflow file with explanations:
 
 * Triggers: Specify the events that trigger the workflow, such as push, pull_request, or a scheduled time.
 * Jobs: Define a sequence of tasks that the workflow will run. Each job runs in a fresh instance of a virtual environment.
