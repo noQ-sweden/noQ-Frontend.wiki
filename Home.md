@@ -36,6 +36,6 @@ In our organization, we use GitHub workflows to automate the testing, building, 
 Workflow Files
 Each workflow file in the .github/workflows directory defines a specific pipeline. Here are the main components of a typical workflow file:
 
-Triggers: Specify the events that trigger the workflow, such as push, pull_request, or a scheduled time.
-Jobs: Define a sequence of tasks that the workflow will run. Each job runs in a fresh instance of a virtual environment.
-Steps: Individual tasks within a job. These can include actions like checking out the repository, setting up Node.js, installing dependencies, running tests, and deploying the application.
+* Triggers: Specify the events that trigger the workflow, such as push, pull_request, or a scheduled time.
+* Jobs: Define a sequence of tasks that the workflow will run. Each job runs in a fresh instance of a virtual environment.
+* Steps: Individual tasks within a job. These can include actions like checking out the repository, setting up Node.js, installing dependencies, running tests, and deploying the application.
