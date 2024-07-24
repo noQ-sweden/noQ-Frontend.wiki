@@ -41,7 +41,7 @@ Each workflow file in the .github/workflows directory defines a specific pipelin
   * Steps: Individual tasks within a job. These can include actions like checking out the repository, setting up Node.js, installing dependencies, 
     running tests, and deploying the application.
 
-## Pipelines
+Pipelines
  * tests.yml: This file runs the command npm run lint, which usually executes a linter (a tool that analyzes the source code to find potential errors) 
    as defined in the project's package.json. Linting helps maintain code quality and coding standards.
  
