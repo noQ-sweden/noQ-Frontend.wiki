@@ -30,7 +30,7 @@ If you're developing with VS Code, following plug-ins will make your life a bit 
 * Project uses Vite for builds. You can find a comprehensive 33 video guide to Vite in youtube: [https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST](https://www.youtube.com/playlist?list=PLXDouhCU5r6qxq4Ad3bXpzJEQtRvMKuST)
 * Tailwind css documentation: [https://tailwindcss.com/docs](https://tailwindcss.com/docs)
 
-## GitHub Workflow
+# GitHub Workflow
 In our organization, we use GitHub workflows to automate the testing, building, and deployment of our projects. These workflows are defined using YAML files located in the .github/workflows directory of each repository.
 
 Workflow Files
